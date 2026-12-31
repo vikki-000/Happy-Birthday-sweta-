@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Dear Sweta ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #fff0f5, #ffe4ed, #ffffff);
+    color: #713b50;
+    overflow-x: hidden;
+}
+
+header {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    position: relative;
+}
+
+.hero {
+    max-width: 650px;
+    animation: appear 1.5s ease;
+}
+
+.small {
+    font-family: Arial, sans-serif;
+    letter-spacing: 5px;
+    font-size: 12px;
+    color: #c46b91;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(42px, 10vw, 76px);
+    color: #c44f7d;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.8;
+    color: #89566b;
+}
+
+.heart {
+    font-size: 55px;
+    margin: 25px 0;
+    animation: heartbeat 1.5s infinite;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 32px;
+    border: none;
+    border-radius: 40px;
+    background: #cf6590;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 8px 25px #d77b9c55;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    background: #b94e7b;
+}
+
+section {
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 35px;
+    color: #bf5d83;
+    font-weight: normal;
+    margin-bottom: 35px;
+}
+
+.card {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 35px 25px;
+    background: #ffffffc9;
+    border: 1px solid #f7cbd9;
+    border-radius: 25px;
+    box-shadow: 0 12px 35px #d68ca51c;
+    line-height: 1.9;
+    animation: appear 1s ease;
+}
+
+.card h2 {
+    color: #c45d85;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.card p {
+    font-size: 17px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    background: white;
+    border: 1px solid #f3c1d2;
+    border-radius: 15px;
+    min-width: 75px;
+    padding: 17px 12px;
+}
+
+.time-box span {
+    display: block;
+    font-size: 27px;
+    color: #c44f7d;
+}
+
+.time-box small {
+    font-family: Arial, sans-serif;
+    color: #a36b80;
+}
+
+.letter {
+    text-align: left;
+    line-height: 2;
+}
+
+.letter h2 {
+    text-align: center;
+}
+
+.hidden-message {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #fff0f5;
+    border-radius: 15px;
+    animation: appear 1s ease;
+}
+
+footer {
+    padding: 45px 15px;
+    text-align: center;
+    background: #fbdce7;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #bd527e;
+    font-weight: normal;
+}
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    color: #e78eae;
+    pointer-events: none;
+    animation: floatUp 7s linear forwards;
+    z-index: 5;
+}
+
+.music {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    border: none;
+    border-radius: 50px;
+    padding: 13px 18px;
+    background: #c75e88;
+    color: white;
+    cursor: pointer;
+    z-index: 10;
+    box-shadow: 0 5px 15px #0002;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 500px) {
+    .card {
+        padding: 27px 18px;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <div class="small">A LITTLE WORLD OF LOVE</div>
+
+        <h1>My dear Sweta</h1>
+
+        <div class="heart">♡</div>
+
+        <p>
+            Some people make life beautiful just by being in it.
+            You are one of those special people.
+        </p>
+
+        <button class="btn" onclick="document.getElementById('birthday').scrollIntoView()">
+            Open Your Surprise ♡
+        </button>
+    </div>
+</header>
+
+<section id="birthday">
+    <h2 class="section-title">A Special Day For You</h2>
+
+    <div class="card">
+        <div style="font-size:55px;">🎂</div>
+        <h2>Happy Birthday, Sweta!</h2>
+        <p>
+            May your life always be filled with happiness,
+            beautiful memories, endless smiles and wonderful moments.
+        </p>
+        <div style="font-size:35px; margin-top:15px;">🌷 ♡ 🌷</div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Counting The Moments</h2>
+
+    <div class="card">
+        <p style="margin-bottom:25px;">
+            A beautiful day is getting closer...
+        </p>
+
+        <div class="countdown">
+            <div class="time-box">
+                <span id="days">00</span>
+                <small>Days</small>
+            </div>
+
+            <div class="time-box">
+                <span id="hours">00</span>
+                <small>Hours</small>
+            </div>
+
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+            </div>
+
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+            </div>
+        </div>
+
+        <p id="countMessage" style="margin-top:25px;">
+            January 1 — Your Special Day ❤️
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">A Little Message For You</h2>
+
+    <div class="card">
+        <h2>Dear Sister ♡</h2>
+
+        <p>
+            You are not just my sister, you are one of the
+            most precious parts of my life.
+            <br><br>
+            I hope you always find reasons to smile.
+            May every dream you carry in your heart
+            slowly turn into reality.
+            <br><br>
+            Never stop being the wonderful person you are.
+            Keep shining, keep growing and always stay happy.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">One Little Surprise</h2>
+
+    <div class="card">
+        <div style="font-size:50px;">🎁</div>
+
+        <h2>Something From My Heart</h2>
+
+        <p>
+            There is a little message waiting just for you.
+        </p>
+
+        <button class="btn" onclick="showSurprise()">
+            Reveal My Message ♡
+        </button>
+
+        <div class="hidden-message" id="surprise">
+            <h2>Always Remember ❤️</h2>
+            <p>
+                No matter how much time passes or how far life takes us,
+                you will always be my precious sister.
+                <br><br>
+                Keep smiling, Sweta.
+                You deserve all the beautiful things in this world.
+                <br><br>
+                Lots of love, always. ❤️
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">A Letter For You</h2>
+
+    <div class="card letter">
+        <h2>My dear Sweta</h2>
+
+        Dear Sweta,
+
+        <br><br>
+
+        I may not always express everything in words,
+        but I want you to know how special you are to me.
+
+        <br><br>
+
+        Your happiness matters, your dreams matter,
+        and every little achievement of yours makes
+        this brother proud.
+
+        <br><br>
+
+        I wish you a life full of beautiful opportunities,
+        good people, unforgettable memories and unlimited happiness.
+
+        <br><br>
+
+        Always believe in yourself.
+        Never think that you are alone.
+        Your brother's good wishes will always be with you.
+
+        <br><br>
+
+        Stay blessed and keep smiling.
+
+        <br><br>
+
+        With lots of love,
+
+        <br>
+
+        <strong style="color:#c44f7d;">Vikki ❤️</strong>
+    </div>
+</section>
+
+<footer>
+    <h2>Made With Love ♡</h2>
+    <p>For the most special sister, Sweta.</p>
+    <p style="margin-top:15px;">Vikki ♡</p>
+    <p style="font-size:12px;">A little website, a lot of love.</p>
+</footer>
+
+<button class="music" id="musicBtn" onclick="toggleMusic()">
+    ♫ Play Music
+</button>
+
+<script>
+
+// Birthday countdown
+function updateCountdown() {
+    const birthday = new Date("January 1, 2027 00:00:00").getTime();
+    const now = new Date().getTime();
+    const distance = birthday - now;
+
+    if (distance <= 0) {
+        document.getElementById("days").innerText = "00";
+        document.getElementById("hours").innerText = "00";
+        document.getElementById("minutes").innerText = "00";
+        document.getElementById("seconds").innerText = "00";
+        document.getElementById("countMessage").innerText =
+            "Today is your special day! Happy Birthday Sweta! ❤️";
+        return;
+    }
+
+    document.getElementById("days").innerText =
+        Math.floor(distance / (1000 * 60 * 60 * 24));
+
+    document.getElementById("hours").innerText =
+        Math.floor((distance / (1000 * 60 * 60)) % 24);
+
+    document.getElementById("minutes").innerText =
+        Math.floor((distance / (1000 * 60)) % 60);
+
+    document.getElementById("seconds").innerText =
+        Math.floor((distance / 1000) % 60);
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+
+// Surprise message
+function showSurprise() {
+    const message = document.getElementById("surprise");
+
+    message.style.display = "block";
+
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+
+// Floating hearts
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+    heart.innerHTML = Math.random() > 0.5 ? "♡" : "♥";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 22) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 10000);
+}
+
+setInterval(createHeart, 650);
+
+
+// Soft original background music
+let audioContext;
+let musicPlaying = false;
+let musicTimer;
+let noteIndex = 0;
+
+const notes = [
+    261.63, 329.63, 392.00, 329.63,
+    293.66, 349.23, 440.00, 349.23,
+    261.63, 329.63, 392.00, 523.25
+];
+
+function playNote() {
+    if (!musicPlaying || !audioContext) return;
+
+    const oscillator = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+
+    oscillator.type = "sine";
+    oscillator.frequency.value = notes[noteIndex % notes.length];
+
+    gain.gain.setValueAtTime(0.0001, audioContext.currentTime);
+    gain.gain.exponentialRampToValueAtTime(
+        0.07, audioContext.currentTime + 0.08
+    );
+    gain.gain.exponentialRampToValueAtTime(
+        0.0001, audioContext.currentTime + 0.65
+    );
+
+    oscillator.connect(gain);
+    gain.connect(audioContext.destination);
+
+    oscillator.start();
+    oscillator.stop(audioContext.currentTime + 0.7);
+
+    noteIndex++;
+}
+
+function toggleMusic() {
+    const button = document.getElementById("musicBtn");
+
+    if (!audioContext) {
+        const Audio = window.AudioContext || window.webkitAudioContext;
+
+        if (!Audio) {
+            button.innerText = "Music unavailable";
+            return;
+        }
+
+        audioContext = new Audio();
+    }
+
+    if (audioContext.state === "suspended") {
+        audioContext.resume();
+    }
+
+    musicPlaying = !musicPlaying;
+
+    if (musicPlaying) {
+        button.innerText = "♫ Music On";
+        playNote();
+        musicTimer = setInterval(playNote, 650);
+    } else {
+        button.innerText = "♫ Play Music";
+        clearInterval(musicTimer);
+    }
+}
+
+</script>
+
+</body>
+</html>
